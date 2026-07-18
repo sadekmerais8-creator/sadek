@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة المبرمج المحترف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header class="navbar">
+        <div class="logo">أكاديمية الكود</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#courses">الدورات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الترحيبي -->
+    <section id="hero" class="hero-section">
+        <h1>ابدأ رحلتك في عالم البرمجة اليوم</h1>
+        <p>تعلم لغات الويب الأساسية والمتقدمة بأسلوب تفاعلي واحترافي.</p>
+        <a href="#courses" class="btn">استكشف الدورات</a>
+    </section>
+
+    <!-- قسم الكورسات -->
+    <section id="courses" class="courses-section">
+        <h2 class="section-title">مسارات التعلم المتاحة</h2>
+        <div class="courses-container">
+            
+            <div class="card">
+                <h3>HTML5</h3>
+                <p>هيكل صفحات الويب وتصميم أساسيات المواقع من الصفر.</p>
+                <button class="course-btn" onclick="startCourse('HTML')">ابدأ التعلم</button>
+            </div>
+
+            <div class="card">
+                <h3>CSS3</h3>
+                <p>تنسيق الصفحات، إضافة الألوان، وتحويل التصاميم إلى لوحات فنية.</p>
+                <button class="course-btn" onclick="startCourse('CSS')">ابدأ التعلم</button>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>إضافة التفاعل والذكاء لصفحات موقعك وجعلها حيوية.</p>
+                <button class="course-btn" onclick="startCourse('JavaScript')">ابدأ التعلم</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section id="contact" class="contact-section">
+        <h2>تواصل معنا</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="الاسم الكامل" required>
+            <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+            <textarea id="message" placeholder="رسالتك أو استفسارك" rows="5" required></textarea>
+            <button type="submit" class="btn">إرسال الرسالة</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © منصة المبرمج المحترف 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
